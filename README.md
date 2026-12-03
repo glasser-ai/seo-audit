@@ -1,6 +1,6 @@
 # Glasser SEO Audit
 
-An SEO audit of your own website, for Claude.
+An SEO audit of your own website, with plugins for Claude and Grok Bot.
 
 Give it a domain. It checks technical and on-page health, rankings and their
 trend, keyword opportunities, organic competitors and the keywords they rank
@@ -29,7 +29,7 @@ each data call consumes your Glasser workspace balance. See
 [glasser.ai/docs](https://glasser.ai/docs) for per-call pricing. The report
 ends with a link to every call it used.
 
-## Install
+## Use in Claude
 
 **Claude Code**
 
@@ -47,6 +47,17 @@ Then ask, for example:
 - *What keywords do my competitors rank for that example.com does not?*
 - *Is example.com cited in AI answers, and by which pages?*
 - *Here is last month's audit — what has changed?*
+
+## Use in Grok Bot
+
+The Grok Bot package includes the SEO Audit Skill and the Glasser SEO connector.
+The listing is pending. After installation, open **Connect apps** and authenticate
+**Glasser SEO Audit** when prompted. Attach the connector to a chat and try one of
+these prompts.
+
+- *Find relevant keywords for my business, compare search volume and difficulty, and recommend 5 to focus on.*
+- *Check my website’s Google rankings, estimated organic traffic, and top-ranking keywords.*
+- *Check a page on my website for SEO issues and tell me which 3 fixes to prioritize.*
 
 ## Authentication
 
@@ -82,6 +93,11 @@ plugins/glasser-seo-audit/
 ├── LICENSE
 ├── README.md
 └── skills/seo-audit/               the audit workflow and report format
+.cursor-plugin/plugin.json         Grok plugin manifest
+plugins/glasser-seo-audit-grok/
+├── .mcp.json                       the Glasser SEO connector
+├── assets/                         Grok listing logo
+└── skills/seo-audit/               the audit workflow for Grok Bot
 scripts/                            consistency check and the version bump
 ```
 
