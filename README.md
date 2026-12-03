@@ -52,7 +52,7 @@ Then ask, for example:
 
 The Grok Bot package includes the SEO Audit Skill and the Glasser SEO connector.
 The listing is pending. After installation, open **Connect apps** and authenticate
-**Glasser SEO Audit** when prompted. Attach the connector to a chat and try one of
+**SEO Audit By Glasser** when prompted. Attach the connector to a chat and try one of
 these prompts.
 
 - *Find relevant keywords for my business, compare search volume and difficulty, and recommend 5 to focus on.*
