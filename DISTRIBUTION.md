@@ -9,8 +9,9 @@ consistent.
 |---|---|---|
 | Claude Code, self-hosted marketplace | `/plugin marketplace add glasser-ai/seo-audit` | live on push |
 | Anthropic plugin directory (claude.ai, Claude Desktop) | claude.ai/directory/manage: submit this repo as a Plugin bundle (path `plugins/glasser-seo-audit`) | v0.2.10 refused by directory policy; scheduled commit checks are active; never live |
+| Grok Bot Marketplace | [Submit the public repository URL](https://grok.com/marketplace/submit-a-plugin) and select Grok Bot | App testing and submission pending |
 
-## Release checklist
+## Claude release checklist
 
 1. Edit files under `plugins/glasser-seo-audit/`.
 2. `node scripts/bump-version.mjs <version>` — writes the version into the
@@ -22,6 +23,19 @@ consistent.
 5. In Anthropic's directory, click **Check for new commits** and confirm
    the new commit passes **Directory policy**. Local validation does not run
    that policy review.
+
+## Grok Bot release checklist
+
+1. Update the root `.cursor-plugin/plugin.json` and the components it references
+   under `plugins/glasser-seo-audit-grok/`. The initial package follows the
+   [published ChatGPT v0.2.8 listing](https://chatgpt.com/plugins/plugin_asdk_app_6ace1d83937481919363c701c066004b).
+2. Keep the Grok manifest version and the Skill version in sync. Update them when
+   releasing new Grok package contents.
+3. Test the package locally and in Grok Bot. Authenticate the Glasser connector,
+   confirm the balance tool is available, and verify a small keyword query and
+   the SEO Audit Skill. Use a test Workspace for data queries.
+4. Submit the public repository URL after testing. Include the
+   [Glasser listing logo](https://glasser.ai/logo.svg) and reproducible test steps.
 
 ## The MCP server and the skill
 
