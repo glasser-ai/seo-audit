@@ -8,7 +8,7 @@ metadata:
 
 # SEO audit
 
-This skill uses the Glasser SEO tools from this plugin's `glasser-seo` connector. If the tools are unavailable, open **Connect apps** in Grok Bot, select **Glasser SEO Audit**, and choose **Authenticate** if the connection needs authorization. Sign in to Glasser, choose the Workspace for the audit, and return to Grok Bot. Pause the audit until the tools are available.
+This skill uses the Glasser SEO tools from this plugin's `glasser-seo` connector. If the tools are unavailable, open **Connect apps** in Grok Bot, select **SEO Audit By Glasser**, and choose **Authenticate** if the connection needs authorization. Sign in to Glasser, choose the Workspace for the audit, and return to Grok Bot. Pause the audit until the tools are available.
 
 Use the Glasser SEO tools for all data acquisition here. Reach for another tool only when they have nothing for what is needed.
 
