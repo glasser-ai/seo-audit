@@ -6,9 +6,8 @@ competitors, backlinks, search results and AI search visibility, scores the
 site, and turns the findings into a prioritised action plan. Give it a
 previous report and it shows what changed.
 
-Glasser manages the connections to third-party SEO data providers. Each data call
-uses your Glasser Workspace balance. See the [Glasser documentation](https://glasser.ai/docs)
-for per-call pricing.
+Each data call uses your Glasser Workspace balance. See the
+[Glasser documentation](https://glasser.ai/docs) for per-call pricing.
 
 ## Install
 
