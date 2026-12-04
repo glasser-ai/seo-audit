@@ -6,10 +6,9 @@ competitors, backlinks, search results and AI search visibility, scores the
 site, and turns the findings into a prioritised action plan. Give it a
 previous report and it shows what changed.
 
-The data comes from Semrush, Ahrefs, DataForSEO and Serpstat through
-Glasser's SEO tools. Calls run on your [Glasser](https://glasser.ai) account,
-and each data call consumes your Glasser workspace balance. See
-[glasser.ai/docs](https://glasser.ai/docs) for per-call pricing.
+Glasser manages the connections to third-party SEO data providers. Each data call
+uses your Glasser Workspace balance. See the [Glasser documentation](https://glasser.ai/docs)
+for per-call pricing.
 
 ## Install
 
