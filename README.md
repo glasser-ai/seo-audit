@@ -8,11 +8,10 @@ for that you do not, backlinks, search results and AI search visibility,
 scores the site, and writes a prioritised action plan. Give it a previous
 report and it shows what was fixed, what is new and what moved.
 
-## Where the data comes from
+## Pricing
 
-The plugin connects to Glasser's SEO tools (`https://api.glasser.ai/mcp?toolset=seo`).
-Glasser manages the connections to third-party SEO data providers. Each data call
-uses your Glasser Workspace balance. The report links to each call it used.
+Each data call uses your Glasser Workspace balance. The report links to each call
+it used.
 See the [Glasser documentation](https://glasser.ai/docs) for per-call pricing.
 
 ## Use in Claude
