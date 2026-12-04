@@ -56,10 +56,10 @@ those sections by hand; do not add steps the original does not have.
 
 ## Naming providers
 
-The description, the READMEs and the skill name Semrush, Ahrefs, DataForSEO
-and Serpstat (and the README Serper). Each was confirmed in the Glasser catalog with `search`
-before release. Re-check before adding or removing one, and do not name a
-provider reached only through a scraper.
+The Claude manifest and Skill name Semrush, Ahrefs, DataForSEO and Serpstat.
+We confirmed each provider in the Glasser catalog with `search` before release.
+Re-check before adding or removing a name. Keep providers reached only through
+a scraper out of the list.
 
 ## Claude submission contents
 

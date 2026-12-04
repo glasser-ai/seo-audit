@@ -10,24 +10,10 @@ report and it shows what was fixed, what is new and what moved.
 
 ## Where the data comes from
 
-The plugin connects to Glasser's SEO tools (`https://api.glasser.ai/mcp?toolset=seo`):
-
-| Tool | Data | Providers |
-|---|---|---|
-| `inspect_domain`, `list_ranked_keywords` | organic overview, ranked keywords | DataForSEO, Serpstat, Ahrefs |
-| `inspect_search_visibility` | month-by-month keyword count and traffic | Semrush, DataForSEO |
-| `discover_competitors` | organic competitors | DataForSEO, Serpstat, Ahrefs |
-| `compare_keyword_gap` | the site vs up to four competitors, keyword by keyword | Semrush, DataForSEO |
-| `inspect_keywords`, `research_keywords` | volume, difficulty, keyword ideas | Semrush, Serpstat, DataForSEO, Ahrefs |
-| `inspect_serp` | live Google results | DataForSEO, Serper |
-| `inspect_backlinks`, `compare_backlink_gap` | backlink profile, link-building prospects | Semrush, DataForSEO, Ahrefs |
-| `audit_site`, `inspect_page` | site crawl, single-page check | DataForSEO |
-| `inspect_ai_visibility`, `discover_ai_citations` | citations in AI answers | Ahrefs, DataForSEO |
-
-You need no account with any of them. Calls run on your Glasser account, and
-each data call consumes your Glasser workspace balance. See
-[glasser.ai/docs](https://glasser.ai/docs) for per-call pricing. The report
-ends with a link to every call it used.
+The plugin connects to Glasser's SEO tools (`https://api.glasser.ai/mcp?toolset=seo`).
+Glasser manages the connections to third-party SEO data providers. Each data call
+uses your Glasser Workspace balance. The report links to each call it used.
+See the [Glasser documentation](https://glasser.ai/docs) for per-call pricing.
 
 ## Use in Claude
 
@@ -61,11 +47,10 @@ these prompts.
 
 ## Authentication
 
-Nothing to create or paste. On first use the client opens your browser: sign
-in to Glasser, choose the Workspace whose balance the audit may spend, and
-click **Allow**. That mints a Key named `MCP · <client>` for that Workspace —
-it is listed at https://app.glasser.ai/keys, and revoking it there
-disconnects the client.
+When you first use the plugin, sign in to Glasser in your browser, choose the
+Workspace whose balance the audit may spend, and click **Allow**. Glasser creates
+a Key named `MCP · <client>` for that Workspace. To disconnect the client, revoke
+the Key on the [Keys page](https://app.glasser.ai/keys).
 
 ## Network endpoints and credentials
 
