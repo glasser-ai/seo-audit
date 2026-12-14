@@ -57,7 +57,7 @@ For reviewers and anyone auditing what this plugin reaches.
 
 | Endpoint | Used by | Credential |
 |---|---|---|
-| `https://api.glasser.ai/mcp?toolset=seo` | the MCP server config (the SEO toolset of Glasser's MCP server) | the OAuth access token the client obtains at sign-in |
+| `https://api.glasser.ai/mcp/seo` | the MCP server config (the SEO toolset of Glasser's MCP server) | the OAuth access token the client obtains at sign-in |
 | `https://app.glasser.ai/api/auth` | the client, at sign-in | OAuth authorization server: discovery, client registration, tokens |
 | `https://app.glasser.ai` | sign-in and the Workspace consent page; Key management | your browser session |
 

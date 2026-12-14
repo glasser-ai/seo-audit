@@ -40,11 +40,13 @@ consistent.
 ## The MCP server and the skill
 
 The plugin connects to the SEO toolset of Glasser's MCP server,
-`https://api.glasser.ai/mcp?toolset=seo` (Glasser ADR-0031). Without
-`toolset` the same server serves the seven broker verbs (search / inspect /
-run …); with it, fourteen SEO tools, each one action of the `seo_research`
-Solution, plus `runs_get` and `balance`. OAuth is the same `/mcp` resource:
-the query string is dropped when the token's audience is checked.
+`https://api.glasser.ai/mcp/seo` (Glasser ADR-0031). Without the `/seo`
+path the same server serves the broker verbs (search / inspect / run …); with
+it, the SEO tools, each one action of the `seo_research` Solution, plus
+`runs_get` and `balance`. OAuth is the same `/mcp` resource: the server's
+resource metadata names `/mcp`, which covers `/mcp/seo`. The address carries
+no query string, because Anthropic's directory rejects a server address that
+contains "?", "#" or "@".
 
 `skills/seo-audit/SKILL.md` is `skills/seo-audit/SKILL.md` from
 [glasser-ai/skills](https://github.com/glasser-ai/skills) with only what the
