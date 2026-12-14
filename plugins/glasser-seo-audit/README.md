@@ -27,7 +27,7 @@ Authentication and the list of network endpoints are in the
 | Skill | `skills/seo-audit/SKILL.md` |
 | MCP server | `.mcp.json` |
 
-The MCP config points at `https://api.glasser.ai/mcp?toolset=seo` and carries no
+The MCP config points at `https://api.glasser.ai/mcp/seo` and carries no
 credentials: the server speaks OAuth, so the client signs the user in on
 first use. The plugin ships no executable code.
 
